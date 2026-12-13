@@ -165,9 +165,9 @@
           <p class="lead" data-t="lead">Відмітки й майстерність на картках техніки, статистика за день і налаштування XVM в одному модпаку.</p>
           <div class="meta"><span id="version"></span><span class="build" id="build"></span></div>
           <!-- Release configuration. The release tag and filename come from the EXE link. -->
-          <a id="download" class="download" href="https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r16/SK1PN3S-r16.exe" download
-             data-version="2.4.2.1" data-build="1011" data-bytes="484850688"
-             data-sha256="8d814f58630bead32864d6aa3720a2ec28b025e20defb40e1e5939d77034d9d0">
+          <a id="download" class="download" href="https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17/SK1PN3S-r17.exe" download
+             data-version="2.4.2.1" data-build="1011" data-bytes="485064192"
+             data-sha256="66f40f0305178178767c6dbd4ae2f671a057b5b4e02455d154adeb5284b0875c">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
             <span data-t="download">Завантажити для Windows</span>
           </a>
@@ -184,6 +184,7 @@
     </section>
     <section class="wrap how" id="install" aria-labelledby="instructions">
       <div class="heading"><h2 id="instructions" data-t="how">Як встановити</h2></div>
+      <p class="note" style="margin-top:16px" data-t="updates">Якщо в тебе r16 або тестова r17, один раз установи цю версію вручну. Щоб надалі моди оновлювалися автоматично, постав відповідну галочку під час встановлення.</p>
       <ol>
         <li><span class="num" aria-hidden="true">01</span><div>
           <h3 data-t="s1">Перевір версію гри</h3>
@@ -227,6 +228,7 @@
     byId('hash').textContent = release.sha256;
     const strings = {
       uk: {
+        updates:"Якщо в тебе r16 або тестова r17, один раз установи цю версію вручну. Щоб надалі моди оновлювалися автоматично, постав відповідну галочку під час встановлення.",
         language:'Мова', how:'Як встановити', check:'Перевірити файл', build:'Збірка', unit:'МіБ',
         lead:'Відмітки й майстерність на картках техніки, статистика за день і налаштування XVM в одному модпаку.',
         download:'Завантажити для Windows', copy:'Копіювати', copied:'Скопійовано', select:'Натисни Ctrl+C',
@@ -236,6 +238,7 @@
         footer:'Незалежна збірка модів для World of Tanks EU.'
       },
       cs: {
+        updates:"Pokud máš r16 nebo testovací verzi r17, nainstaluj tuto verzi jednou ručně. Chceš-li mody aktualizovat automaticky, zaškrtni při instalaci příslušnou volbu.",
         language:'Jazyk', how:'Jak nainstalovat modpack', check:'Ověřit soubor', build:'Sestavení', unit:'MiB',
         lead:'Znaky na děle a odznaky mistrovství na kartách vozidel, denní statistiky a nastavení XVM v jednom balíčku.',
         download:'Stáhnout pro Windows', copy:'Kopírovat', copied:'Zkopírováno', select:'Stiskni Ctrl+C',
@@ -245,6 +248,7 @@
         footer:'Nezávislá sada modů pro World of Tanks EU.'
       },
       en: {
+        updates:"If you use r16 or the r17 test build, install this release manually once. To get automatic mod updates from now on, tick the box during installation.",
         language:'Language', how:'How to install', check:'Verify file', build:'Build', unit:'MiB',
         lead:'See Marks of Excellence and Mastery Badges on vehicle cards, track your daily stats and configure XVM in one modpack.',
         download:'Download for Windows', copy:'Copy', copied:'Copied', select:'Press Ctrl+C',
