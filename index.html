@@ -171,9 +171,9 @@
           <p class="lead" data-t="lead">Відмітки й майстерність на картках техніки, статистика за день і налаштування XVM в одному модпаку.</p>
           <div class="meta"><span id="version"></span><span class="build" id="build"></span></div>
           <!-- Release configuration. The release tag and filename come from the EXE link. -->
-          <a id="download" class="download" href="https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17-QA8/SK1PN3S-r17-QA8.exe" download
-             data-version="2.4.2.1" data-build="1011" data-bytes="485226496"
-             data-sha256="7131da0ffa7ac4474a6a41a7d0b2b231b42c223daf0f014d6c512ef09a5e39cf">
+          <a id="download" class="download" href="https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17-QA11/SK1PN3S-r17-QA11.exe" download
+             data-version="2.4.2.1" data-build="1011" data-bytes="485509120"
+             data-sha256="81a56f05d8a63947e42f02aa81c8e0a98ee8d4c4d97fa76fc65bd3a9688aa9a5">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
             <span data-t="download">Завантажити для Windows</span>
           </a>
@@ -189,14 +189,14 @@
       </div>
     </section>
     <section class="wrap news" aria-labelledby="release-notes">
-      <div class="heading"><h2 id="release-notes" data-t="newsTitle">Що нового в QA8</h2></div>
+      <div class="heading"><h2 id="release-notes" data-t="newsTitle">Що нового в QA11</h2></div>
       <div class="changes">
-        <article><h3 data-t="n1">Відмітки в ангарі</h3><p class="note" data-t="d1">Нижню панель тепер можна перетягнути за рядок із відсотком. Так вона не закриватиме потрібні елементи ангара.</p></article>
-        <article><h3 data-t="n2">Прогноз у бою</h3><p class="note" data-t="d2">Картка виглядає як в ангарі. Угорі видно відсоток на початку бою, унизу — прогноз (~), який змінюється з урахуванням шкоди й допомоги команді.</p></article>
-        <article><h3 data-t="n3">Захоплення бази</h3><p class="note" data-t="d3">Смугу захоплення переміщено нижче, щоб вона не перекривала показники міцності команд WGL.</p></article>
-        <article><h3 data-t="n4">Статистика за сьогодні</h3><p class="note" data-t="d4">Підсумки, середні значення й відсотки рознесено по колонках. Між кнопками «Техніка» й «Деталі» стало більше місця.</p></article>
+        <article><h3 data-t="n1">Відмітки в бою та реплеях</h3><p class="note" data-t="d1">Картка стала на 20% меншою за шириною й висотою. Тло напівпрозоре, цифри залишилися яскравими. Утримуй Ctrl і перетягни лівою кнопкою миші рядок із відсотком. Картка запам’ятає позицію.</p></article>
+        <article><h3 data-t="n2">Пошук техніки</h3><p class="note" data-t="d2">Відкрий «Усі відмітки» й введи частину назви танка. Обидві панелі використовують спільні пороги для вибраної машини. Вигляд картки в ангарі не змінився.</p></article>
+        <article><h3 data-t="n3">Сигнал і захоплення бази</h3><p class="note" data-t="d3">Коли біля мінімапи спрацьовує помаранчевий індикатор, лунає короткий «пульк». Виправлено відступ смуги захоплення під показниками міцності команд WGL.</p></article>
+        <article><h3 data-t="n4">Сповіщення про нову версію</h3><p class="note" data-t="d4">Коли вийде наступна версія, в ангарі з’явиться пропозиція відкрити сайт. Вибери «Ні», і нагадування про цю версію більше не з’явиться.</p></article>
       </div>
-      <p class="note detail" data-t="nDetail">Прогноз доступний у випадкових боях на техніці V рівня й вище, коли достатньо даних. Остаточний відсоток визначає сервер після бою.</p>
+      <p class="note detail" data-t="nDetail">Картка доступна у випадкових боях на техніці від V рівня. У бою знак ~ позначає прогноз. У реплеях обидва відсотки приблизні, і картка з’являється лише за наявності підсумків бою.</p>
     </section>
     <section class="wrap how" id="install" aria-labelledby="instructions">
       <div class="heading"><h2 id="instructions" data-t="how">Як встановити</h2></div>
@@ -244,16 +244,16 @@
     byId('hash').textContent = release.sha256;
     const strings = {
       uk: {
-        newsTitle:"Що нового в QA8",
-        n1:"Відмітки в ангарі",
-        d1:"Нижню панель тепер можна перетягнути за рядок із відсотком. Так вона не закриватиме потрібні елементи ангара.",
-        n2:"Прогноз у бою",
-        d2:"Картка виглядає як в ангарі. Угорі видно відсоток на початку бою, унизу — прогноз (~), який змінюється з урахуванням шкоди й допомоги команді.",
-        n3:"Захоплення бази",
-        d3:"Смугу захоплення переміщено нижче, щоб вона не перекривала показники міцності команд WGL.",
-        n4:"Статистика за сьогодні",
-        d4:"Підсумки, середні значення й відсотки рознесено по колонках. Між кнопками «Техніка» й «Деталі» стало більше місця.",
-        nDetail:"Прогноз доступний у випадкових боях на техніці V рівня й вище, коли достатньо даних. Остаточний відсоток визначає сервер після бою.",
+        newsTitle:"Що нового в QA11",
+        n1:"Відмітки в бою та реплеях",
+        d1:"Картка стала на 20% меншою за шириною й висотою. Тло напівпрозоре, цифри залишилися яскравими. Утримуй Ctrl і перетягни лівою кнопкою миші рядок із відсотком. Картка запам’ятає позицію.",
+        n2:"Пошук техніки",
+        d2:"Відкрий «Усі відмітки» й введи частину назви танка. Обидві панелі використовують спільні пороги для вибраної машини. Вигляд картки в ангарі не змінився.",
+        n3:"Сигнал і захоплення бази",
+        d3:"Коли біля мінімапи спрацьовує помаранчевий індикатор, лунає короткий «пульк». Виправлено відступ смуги захоплення під показниками міцності команд WGL.",
+        n4:"Сповіщення про нову версію",
+        d4:"Коли вийде наступна версія, в ангарі з’явиться пропозиція відкрити сайт. Вибери «Ні», і нагадування про цю версію більше не з’явиться.",
+        nDetail:"Картка доступна у випадкових боях на техніці від V рівня. У бою знак ~ позначає прогноз. У реплеях обидва відсотки приблизні, і картка з’являється лише за наявності підсумків бою.",
         language:'Мова', how:'Як встановити', check:'Перевірити файл', build:'Збірка', unit:'МіБ',
         lead:'Відмітки й майстерність на картках техніки, статистика за день і налаштування XVM в одному модпаку.',
         download:'Завантажити для Windows', copy:'Копіювати', copied:'Скопійовано', select:'Натисни Ctrl+C',
@@ -263,16 +263,16 @@
         footer:'Незалежна збірка модів для World of Tanks EU.'
       },
       cs: {
-        newsTitle:"Co je nového v QA8",
-        n1:"Vítězné znaky v garáži",
-        d1:"Spodní panel lze přesunout přetažením řádku s procenty, aby nepřekážel ostatním prvkům garáže.",
-        n2:"Odhad v bitvě",
-        d2:"Panel má stejný vzhled jako v garáži. Nahoře je výchozí hodnota v procentech, dole se podle způsobeného poškození a asistence průběžně mění odhad výsledku (~).",
-        n3:"Obsazování základny",
-        d3:"Lišta je nyní níže, aby nepřekrývala ukazatele výdrže týmů WGL.",
-        n4:"Dnešní statistiky",
-        d4:"Součty, průměry a procenta mají vlastní sloupce. Mezi tlačítky je více místa.",
-        nDetail:"Odhad je k dispozici v náhodných bitvách s vozidly V. a vyšší úrovně, pokud je dostatek údajů. Konečnou hodnotu určí server po bitvě.",
+        newsTitle:"Co je nového v QA11",
+        n1:"Vítězné znaky v bitvě i v záznamu",
+        d1:"Karta je o 20 % užší a nižší. Pozadí je poloprůhledné a čísla zůstávají výrazná. Podrž Ctrl a levým tlačítkem myši přetáhni kartu za řádek s procenty. Nová poloha se uloží.",
+        n2:"Vyhledávání vozidel",
+        d2:"V přehledu „Všechny znaky“ stačí zadat část názvu tanku. Oba panely používají stejné hranice pro vybrané vozidlo. Vzhled karty v garáži se nezměnil.",
+        n3:"Zvuk a obsazování základny",
+        d3:"Rozsvícení oranžové kontrolky u minimapy doprovází krátké zvukové upozornění. Opravili jsme odsazení lišty obsazování základny pod ukazateli výdrže týmů WGL.",
+        n4:"Upozornění na novou verzi",
+        d4:"Až vyjde další verze, v garáži se zobrazí nabídka otevřít stránku ke stažení. Pokud zvolíš „Ne“, upozornění na stejnou verzi se už nezobrazí.",
+        nDetail:"Karta je dostupná v náhodných bitvách s vozidly V. a vyšší úrovně. V bitvě označuje ~ odhad. V záznamu jsou obě procentní hodnoty přibližné a karta se zobrazí jen tehdy, když záznam obsahuje výsledky bitvy.",
         language:'Jazyk', how:'Jak nainstalovat modpack', check:'Ověřit soubor', build:'Sestavení', unit:'MiB',
         lead:'Znaky na děle a odznaky mistrovství na kartách vozidel, denní statistiky a nastavení XVM v jednom balíčku.',
         download:'Stáhnout pro Windows', copy:'Kopírovat', copied:'Zkopírováno', select:'Stiskni Ctrl+C',
@@ -282,16 +282,16 @@
         footer:'Nezávislá sada modů pro World of Tanks EU.'
       },
       en: {
-        newsTitle:"What’s new in QA8",
-        n1:"Marks of Excellence in the Garage",
-        d1:"The lower panel can now be moved by dragging the percentage row, keeping other Garage controls in view.",
-        n2:"Live estimates in battle",
-        d2:"The panel matches the Garage layout. Your starting percentage stays at the top. The estimate (~) at the bottom updates as you deal damage and assist your team.",
-        n3:"Base capture",
-        d3:"The capture bar now sits lower to keep the WGL team HP bars visible.",
-        n4:"Today’s stats",
-        d4:"Totals, averages and percentages have separate columns. The buttons are spaced farther apart.",
-        nDetail:"Estimates are available in Random Battles with Tier V and higher vehicles when there’s enough data. The server determines the final percentage after the battle.",
+        newsTitle:"What’s new in QA11",
+        n1:"Marks of Excellence in battles and replays",
+        d1:"The card is 20% narrower and shorter, with a translucent background and bright numbers. Hold Ctrl and drag the percentage row with the left mouse button. The card remembers its position.",
+        n2:"Vehicle search",
+        d2:"Open “All marks” and type part of a tank’s name. Both panels use the same thresholds for the selected vehicle. The Garage card keeps its original layout.",
+        n3:"Sound and base capture",
+        d3:"A soft pop now accompanies the orange indicator next to the minimap. We adjusted the spacing below the WGL team HP bars to make room for the base capture bar.",
+        n4:"New version alerts",
+        d4:"When the next version is available, a prompt in the Garage will offer to open the download page. Choose “No” to dismiss the alert for that version.",
+        nDetail:"The card is available in Random Battles with Tier V vehicles and above. In battle, ~ marks the estimate. In replays, both percentages are approximate and the card appears only if the recording includes battle results.",
         language:'Language', how:'How to install', check:'Verify file', build:'Build', unit:'MiB',
         lead:'See Marks of Excellence and Mastery Badges on vehicle cards, track your daily stats and configure XVM in one modpack.',
         download:'Download for Windows', copy:'Copy', copied:'Copied', select:'Press Ctrl+C',
