@@ -2,22 +2,37 @@
 
 World of Tanks EU 2.4.2.1 (#1011) · Windows · [SK1PN3S](https://sk1pn3s.github.io/sk1pn3s-modpack/)
 
-🇺🇦 **Українська**
+## 🇺🇦 Що нового в QA8
 
-[Завантажити SK1PN3S-r17-QA8.exe](https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17-QA8/SK1PN3S-r17-QA8.exe). Щоб оновитися вручну, звір версію гри, закрий WoT і запусти файл. Вибери мову, папку гри й готовий набір із 58 модів або окремі моди. Натисни «Встановити…». Запусти гру через Wargaming Game Center. У лаунчері є покрокова інструкція з налаштування XVM.
+- **Відмітки в ангарі.** Нижню панель тепер можна перетягнути за рядок із відсотком. Так вона не закриватиме потрібні елементи ангара.
+- **Прогноз у бою.** Картка виглядає як в ангарі. Угорі видно відсоток на початку бою, унизу — прогноз (~), який змінюється з урахуванням шкоди й допомоги команді.
+- **Захоплення бази.** Смугу захоплення переміщено нижче, щоб вона не перекривала показники міцності команд WGL.
+- **Статистика за сьогодні.** Підсумки, середні значення й відсотки рознесено по колонках. Між кнопками «Техніка» й «Деталі» стало більше місця.
 
-В ангарі перетягни панель відміток за відсоток. У бою на такій самій картці внизу видно прогноз (~). Смугу захоплення бази опущено нижче. У «Сьогодні» збільшено відступи й оновлено кнопки.
+Прогноз доступний у випадкових боях на техніці V рівня й вище, коли достатньо даних. Остаточний відсоток визначає сервер після бою.
 
-🇨🇿 **Čeština**
+[Завантажити SK1PN3S-r17-QA8.exe](https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17-QA8/SK1PN3S-r17-QA8.exe)
 
-[Stáhnout SK1PN3S-r17-QA8.exe](https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17-QA8/SK1PN3S-r17-QA8.exe). Pro ruční aktualizaci zkontroluj verzi hry, zavři WoT a spusť soubor. Vyber jazyk, složku hry a sadu 58 modů nebo jednotlivé mody. Klikni na „Nainstalovat…“. Spusť hru přes Wargaming Game Center. V instalačním programu najdeš podrobný návod k nastavení XVM.
+## 🇨🇿 Co je nového v QA8
 
-V garáži přetáhni panel vítězných znaků za procenta. V bitvě najdeš dole na stejné kartě odhad (~). Lišta obsazování základny je níže. Na kartě „Dnes“ jsou větší rozestupy a nová tlačítka.
+- **Vítězné znaky v garáži.** Spodní panel lze přesunout přetažením řádku s procenty, aby nepřekážel ostatním prvkům garáže.
+- **Odhad v bitvě.** Panel má stejný vzhled jako v garáži. Nahoře je výchozí hodnota v procentech, dole se podle způsobeného poškození a asistence průběžně mění odhad výsledku (~).
+- **Obsazování základny.** Lišta je nyní níže, aby nepřekrývala ukazatele výdrže týmů WGL.
+- **Dnešní statistiky.** Součty, průměry a procenta mají vlastní sloupce. Mezi tlačítky je více místa.
 
-🇬🇧 **English**
+Odhad je k dispozici v náhodných bitvách s vozidly V. a vyšší úrovně, pokud je dostatek údajů. Konečnou hodnotu určí server po bitvě.
 
-[Download SK1PN3S-r17-QA8.exe](https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17-QA8/SK1PN3S-r17-QA8.exe). To update manually, check your game version, close WoT and run the file. Choose your language, game folder and either the 58-mod preset or individual mods. Click “Install…” and launch the game through Wargaming Game Center. The launcher includes a step-by-step guide to configuring XVM.
+[Stáhnout SK1PN3S-r17-QA8.exe](https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17-QA8/SK1PN3S-r17-QA8.exe)
 
-Drag the percentage to move the marks panel in the Garage. In battle, the same card shows an estimate (~) at the bottom. The base capture bar sits lower. The Today card has wider spacing and new buttons.
+## 🇬🇧 What’s new in QA8
+
+- **Marks of Excellence in the Garage.** The lower panel can now be moved by dragging the percentage row, keeping other Garage controls in view.
+- **Live estimates in battle.** The panel matches the Garage layout. Your starting percentage stays at the top. The estimate (~) at the bottom updates as you deal damage and assist your team.
+- **Base capture.** The capture bar now sits lower to keep the WGL team HP bars visible.
+- **Today’s stats.** Totals, averages and percentages have separate columns. The buttons are spaced farther apart.
+
+Estimates are available in Random Battles with Tier V and higher vehicles when there’s enough data. The server determines the final percentage after the battle.
+
+[Download SK1PN3S-r17-QA8.exe](https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17-QA8/SK1PN3S-r17-QA8.exe)
 
 SHA-256 · 7131da0ffa7ac4474a6a41a7d0b2b231b42c223daf0f014d6c512ef09a5e39cf
