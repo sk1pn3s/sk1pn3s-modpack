@@ -76,6 +76,12 @@
     .scope:after{inset:8%;border:1px dashed #bbdca843}
     .panda{position:absolute;width:min(97%,592px);height:auto;bottom:-4%;filter:drop-shadow(0 24px 23px #000a)}
     .art:after{position:absolute;content:"";inset:0 -10%;background:linear-gradient(transparent 86%,#0b100f70 98%,#0b100fad);pointer-events:none}
+    .news{padding-top:clamp(30px,4vw,48px)}
+    .changes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 44px;margin:26px 0 20px}
+    .changes article{border-inline-start:2px solid #47795a;padding-inline-start:16px}
+    .changes h3{margin:0 0 6px}
+    .news .detail{font-size:14px;max-width:90ch}
+    @media(max-width:740px){.changes{grid-template-columns:1fr;gap:18px;margin:20px 0}.changes article{padding-inline-start:12px}}
     .how{padding:48px 0 40px}
     .heading{gap:20px}
     .heading:after{content:"";height:1px;background:var(--line);flex:1}
@@ -182,9 +188,19 @@
         </div>
       </div>
     </section>
+    <section class="wrap news" aria-labelledby="release-notes">
+      <div class="heading"><h2 id="release-notes" data-t="newsTitle">Що нового в QA8</h2></div>
+      <div class="changes">
+        <article><h3 data-t="n1">Відмітки в ангарі</h3><p class="note" data-t="d1">Нижню панель тепер можна перетягнути за рядок із відсотком. Так вона не закриватиме потрібні елементи ангара.</p></article>
+        <article><h3 data-t="n2">Прогноз у бою</h3><p class="note" data-t="d2">Картка виглядає як в ангарі. Угорі видно відсоток на початку бою, унизу — прогноз (~), який змінюється з урахуванням шкоди й допомоги команді.</p></article>
+        <article><h3 data-t="n3">Захоплення бази</h3><p class="note" data-t="d3">Смугу захоплення переміщено нижче, щоб вона не перекривала показники міцності команд WGL.</p></article>
+        <article><h3 data-t="n4">Статистика за сьогодні</h3><p class="note" data-t="d4">Підсумки, середні значення й відсотки рознесено по колонках. Між кнопками «Техніка» й «Деталі» стало більше місця.</p></article>
+      </div>
+      <p class="note detail" data-t="nDetail">Прогноз доступний у випадкових боях на техніці V рівня й вище, коли достатньо даних. Остаточний відсоток визначає сервер після бою.</p>
+    </section>
     <section class="wrap how" id="install" aria-labelledby="instructions">
       <div class="heading"><h2 id="instructions" data-t="how">Як встановити</h2></div>
-      <p class="note" style="margin-top:16px" data-t="updates">Закрий WoT і встанови QA8 вручну. В ангарі перетягни панель відміток за відсоток. У бою на такій самій картці внизу видно прогноз (~). Смугу захоплення бази опущено нижче. У «Сьогодні» збільшено відступи й оновлено кнопки.</p>
+
       <ol>
         <li><span class="num" aria-hidden="true">01</span><div>
           <h3 data-t="s1">Перевір версію гри</h3>
@@ -228,7 +244,16 @@
     byId('hash').textContent = release.sha256;
     const strings = {
       uk: {
-        updates:"Закрий WoT і встанови QA8 вручну. В ангарі перетягни панель відміток за відсоток. У бою на такій самій картці внизу видно прогноз (~). Смугу захоплення бази опущено нижче. У «Сьогодні» збільшено відступи й оновлено кнопки.",
+        newsTitle:"Що нового в QA8",
+        n1:"Відмітки в ангарі",
+        d1:"Нижню панель тепер можна перетягнути за рядок із відсотком. Так вона не закриватиме потрібні елементи ангара.",
+        n2:"Прогноз у бою",
+        d2:"Картка виглядає як в ангарі. Угорі видно відсоток на початку бою, унизу — прогноз (~), який змінюється з урахуванням шкоди й допомоги команді.",
+        n3:"Захоплення бази",
+        d3:"Смугу захоплення переміщено нижче, щоб вона не перекривала показники міцності команд WGL.",
+        n4:"Статистика за сьогодні",
+        d4:"Підсумки, середні значення й відсотки рознесено по колонках. Між кнопками «Техніка» й «Деталі» стало більше місця.",
+        nDetail:"Прогноз доступний у випадкових боях на техніці V рівня й вище, коли достатньо даних. Остаточний відсоток визначає сервер після бою.",
         language:'Мова', how:'Як встановити', check:'Перевірити файл', build:'Збірка', unit:'МіБ',
         lead:'Відмітки й майстерність на картках техніки, статистика за день і налаштування XVM в одному модпаку.',
         download:'Завантажити для Windows', copy:'Копіювати', copied:'Скопійовано', select:'Натисни Ctrl+C',
@@ -238,7 +263,16 @@
         footer:'Незалежна збірка модів для World of Tanks EU.'
       },
       cs: {
-        updates:"Zavři WoT a nainstaluj QA8 ručně. V garáži přetáhni panel vítězných znaků za procenta. V bitvě najdeš dole na stejné kartě odhad (~). Lišta obsazování základny je níže. Na kartě „Dnes“ jsou větší rozestupy a nová tlačítka.",
+        newsTitle:"Co je nového v QA8",
+        n1:"Vítězné znaky v garáži",
+        d1:"Spodní panel lze přesunout přetažením řádku s procenty, aby nepřekážel ostatním prvkům garáže.",
+        n2:"Odhad v bitvě",
+        d2:"Panel má stejný vzhled jako v garáži. Nahoře je výchozí hodnota v procentech, dole se podle způsobeného poškození a asistence průběžně mění odhad výsledku (~).",
+        n3:"Obsazování základny",
+        d3:"Lišta je nyní níže, aby nepřekrývala ukazatele výdrže týmů WGL.",
+        n4:"Dnešní statistiky",
+        d4:"Součty, průměry a procenta mají vlastní sloupce. Mezi tlačítky je více místa.",
+        nDetail:"Odhad je k dispozici v náhodných bitvách s vozidly V. a vyšší úrovně, pokud je dostatek údajů. Konečnou hodnotu určí server po bitvě.",
         language:'Jazyk', how:'Jak nainstalovat modpack', check:'Ověřit soubor', build:'Sestavení', unit:'MiB',
         lead:'Znaky na děle a odznaky mistrovství na kartách vozidel, denní statistiky a nastavení XVM v jednom balíčku.',
         download:'Stáhnout pro Windows', copy:'Kopírovat', copied:'Zkopírováno', select:'Stiskni Ctrl+C',
@@ -248,7 +282,16 @@
         footer:'Nezávislá sada modů pro World of Tanks EU.'
       },
       en: {
-        updates:"Close WoT and install QA8 manually. Drag the percentage to move the marks panel in the Garage. In battle, the same card shows an estimate (~) at the bottom. The base capture bar sits lower. The Today card has wider spacing and new buttons.",
+        newsTitle:"What’s new in QA8",
+        n1:"Marks of Excellence in the Garage",
+        d1:"The lower panel can now be moved by dragging the percentage row, keeping other Garage controls in view.",
+        n2:"Live estimates in battle",
+        d2:"The panel matches the Garage layout. Your starting percentage stays at the top. The estimate (~) at the bottom updates as you deal damage and assist your team.",
+        n3:"Base capture",
+        d3:"The capture bar now sits lower to keep the WGL team HP bars visible.",
+        n4:"Today’s stats",
+        d4:"Totals, averages and percentages have separate columns. The buttons are spaced farther apart.",
+        nDetail:"Estimates are available in Random Battles with Tier V and higher vehicles when there’s enough data. The server determines the final percentage after the battle.",
         language:'Language', how:'How to install', check:'Verify file', build:'Build', unit:'MiB',
         lead:'See Marks of Excellence and Mastery Badges on vehicle cards, track your daily stats and configure XVM in one modpack.',
         download:'Download for Windows', copy:'Copy', copied:'Copied', select:'Press Ctrl+C',
