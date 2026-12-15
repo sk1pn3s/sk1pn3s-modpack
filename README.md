@@ -1,38 +1,68 @@
-# 🐼 SK1PN3S ModPack · r17-QA11
+# 🐼 SK1PN3S ModPack · r18 Preview3
 
-World of Tanks EU 2.4.2.1 (#1011) · Windows · [SK1PN3S](https://sk1pn3s.github.io/sk1pn3s-modpack/)
+[**SK1PN3S-r18-Preview3.exe**](https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r18-Preview3/SK1PN3S-r18-Preview3.exe) · [r17-QA11](https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17-QA11/SK1PN3S-r17-QA11.exe)
 
-## 🇺🇦 Що нового в QA11
+**[SK1PN3S ModPack](https://sk1pn3s.github.io/sk1pn3s-modpack/) · Windows · WoT EU 2.4.2.1 #1011**  
+`SK1PN3S-r18-Preview3.exe` · 647.9 MiB
 
-- **Відмітки в бою та реплеях.** Картка стала на 20% меншою за шириною й висотою. Тло напівпрозоре, цифри залишилися яскравими. Утримуй Ctrl і перетягни лівою кнопкою миші рядок із відсотком. Картка запам’ятає позицію.
-- **Пошук техніки.** Відкрий «Усі відмітки» й введи частину назви танка. Обидві панелі використовують спільні пороги для вибраної машини. Вигляд картки в ангарі не змінився.
-- **Сигнал і захоплення бази.** Коли біля мінімапи спрацьовує помаранчевий індикатор, лунає короткий «пульк». Виправлено відступ смуги захоплення під показниками міцності команд WGL.
-- **Сповіщення про нову версію.** Коли вийде наступна версія, в ангарі з’явиться пропозиція відкрити сайт. Вибери «Ні», і нагадування про цю версію більше не з’явиться.
+## 🇺🇦 Що нового в r18 Preview3
 
-Картка доступна у випадкових боях на техніці від V рівня. У бою знак ~ позначає прогноз. У реплеях обидва відсотки приблизні, і картка з’являється лише за наявності підсумків бою.
+**Історія відміток**  
+На картці техніки від V рівня з’явилася «Історія». На графіку видно до 100 останніх боїв. Кожна точка відкриває результат бою й показує, як змінився відсоток відмітки.
 
-[Завантажити SK1PN3S-r17-QA11.exe](https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17-QA11/SK1PN3S-r17-QA11.exe)
+**Порівняння мап**  
+Розділ «Мапи» показує, де на цій машині найкращі середні результати. Історію можна доповнити старими реплеями. Вони залишаються на твоєму ПК.
 
-## 🇨🇿 Co je nového v QA11
+**Чіткіший прогноз у бою**  
+Цифри стали більшими й контрастнішими. Картка за замовчуванням розташована правіше, щоб нагороди не закривали прогноз. Позиція, яку ти вибрав вручну, зберігається.
 
-- **Vítězné znaky v bitvě i v záznamu.** Karta je o 20 % užší a nižší. Pozadí je poloprůhledné a čísla zůstávají výrazná. Podrž Ctrl a levým tlačítkem myši přetáhni kartu za řádek s procenty. Nová poloha se uloží.
-- **Vyhledávání vozidel.** V přehledu „Všechny znaky“ stačí zadat část názvu tanku. Oba panely používají stejné hranice pro vybrané vozidlo. Vzhled karty v garáži se nezměnil.
-- **Zvuk a obsazování základny.** Rozsvícení oranžové kontrolky u minimapy doprovází krátké zvukové upozornění. Opravili jsme odsazení lišty obsazování základny pod ukazateli výdrže týmů WGL.
-- **Upozornění na novou verzi.** Až vyjde další verze, v garáži se zobrazí nabídka otevřít stránku ke stažení. Pokud zvolíš „Ne“, upozornění na stejnou verzi se už nezobrazí.
+**Підсумок реплею**  
+Тепер видно шкоду, допомогу й загальну суму. Якщо лічильник у бою пропустив частину шкоди, картка показує різницю окремо. Вона вже врахована в підсумку.
 
-Karta je dostupná v náhodných bitvách s vozidly V. a vyšší úrovně. V bitvě označuje ~ odhad. V záznamu jsou obě procentní hodnoty přibližné a karta se zobrazí jen tehdy, když záznam obsahuje výsledky bitvy.
+Підсумок доступний у реплеях із результатами бою. Округлені відсотки позначено як приблизні.
 
-[Stáhnout SK1PN3S-r17-QA11.exe](https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17-QA11/SK1PN3S-r17-QA11.exe)
+Попередня версія для ручного встановлення. Налаштування стабільної версії зберігаються окремо.
 
-## 🇬🇧 What’s new in QA11
+---
 
-- **Marks of Excellence in battles and replays.** The card is 20% narrower and shorter, with a translucent background and bright numbers. Hold Ctrl and drag the percentage row with the left mouse button. The card remembers its position.
-- **Vehicle search.** Open “All marks” and type part of a tank’s name. Both panels use the same thresholds for the selected vehicle. The Garage card keeps its original layout.
-- **Sound and base capture.** A soft pop now accompanies the orange indicator next to the minimap. We adjusted the spacing below the WGL team HP bars to make room for the base capture bar.
-- **New version alerts.** When the next version is available, a prompt in the Garage will offer to open the download page. Choose “No” to dismiss the alert for that version.
+## 🇨🇿 Co je nového v r18 Preview3
 
-The card is available in Random Battles with Tier V vehicles and above. In battle, ~ marks the estimate. In replays, both percentages are approximate and the card appears only if the recording includes battle results.
+**Historie vítězných znaků**  
+Na kartě znaků u vozidel V. a vyšší úrovně přibyla Historie. Graf zachycuje až 100 posledních bitev. Každý bod ukazuje výsledek bitvy a změnu procent.
 
-[Download SK1PN3S-r17-QA11.exe](https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17-QA11/SK1PN3S-r17-QA11.exe)
+**Porovnání map**  
+V části Mapy je vidět, kde s daným vozidlem dosahuješ nejlepších průměrných výsledků. Historii lze doplnit staršími záznamy bitev. Soubory zůstávají na tvém počítači.
 
-SHA-256 · 81a56f05d8a63947e42f02aa81c8e0a98ee8d4c4d97fa76fc65bd3a9688aa9a5
+**Čitelnější odhad v bitvě**  
+Číslice jsou větší a kontrastnější. Výchozí poloha karty je víc vpravo, takže ji nezakrývají oznámení o medailích. Ručně nastavená poloha zůstává zachována.
+
+**Souhrn na konci záznamu**  
+Karta zobrazuje poškození, asistenci a jejich součet. Pokud počítadlo v bitvě část poškození nezaznamenalo, rozdíl se zobrazí zvlášť. V součtu už je započítaný.
+
+Souhrn je dostupný u záznamů s výsledky bitvy. Zaokrouhlená procenta jsou označena jako přibližná.
+
+Testovací verze pro ruční instalaci. Nastavení stabilní verze se ukládá zvlášť.
+
+---
+
+## 🇬🇧 What’s new in r18 Preview3
+
+**Mark of Excellence history**  
+The marks panel now includes History for Tier V vehicles and above. The graph covers up to 100 recent battles. Each point shows the battle result and how your percentage changed.
+
+**Map comparisons**  
+The Maps view shows where you get the best average results with each vehicle. You can fill gaps in your history with older replays. The files stay on your PC.
+
+**A clearer estimate in battle**  
+Larger digits and stronger contrast make the estimate easier to read. The panel now sits farther right by default, clear of medal alerts. Your custom position stays where you put it.
+
+**Replay summary**  
+The final panel shows damage, assistance and the combined total. If the in-battle counter missed any damage, the difference appears on a separate line and is already included in the total.
+
+The summary is available for replays that contain battle results. Rounded percentages are marked as approximate.
+
+This preview is a manual install. Your stable version settings are stored separately.
+
+---
+
+SHA-256 `0a94ddd1b96594dd41116bb573775d773fd7f0ba3535b7cc9a83699bfe6afcd5`
