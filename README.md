@@ -1,68 +1,67 @@
-# 🐼 SK1PN3S ModPack · r18 Preview3
+# 🐼 SK1PN3S ModPack · r18 Preview6 · WoT EU 2.4.2.2
 
-[**SK1PN3S-r18-Preview3.exe**](https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r18-Preview3/SK1PN3S-r18-Preview3.exe) · [r17-QA11](https://github.com/sk1pn3s/sk1pn3s-modpack/releases/download/r17-QA11/SK1PN3S-r17-QA11.exe)
+**[SK1PN3S ModPack](https://sk1pn3s.github.io/sk1pn3s-modpack/) · WoT EU 2.4.2.2 #1018 · Windows · XVM 14.0.0.0024**
 
-**[SK1PN3S ModPack](https://sk1pn3s.github.io/sk1pn3s-modpack/) · Windows · WoT EU 2.4.2.1 #1011**  
-`SK1PN3S-r18-Preview3.exe` · 647.9 MiB
+SK1PN3S-r18-Preview6.exe · 647.7 MiB · [GitHub Releases](https://github.com/sk1pn3s/sk1pn3s-modpack/releases)
 
-## 🇺🇦 Що нового в r18 Preview3
+## 🇺🇦 Що нового · r18 Preview6
 
-**Історія відміток**  
-На картці техніки від V рівня з’явилася «Історія». На графіку видно до 100 останніх боїв. Кожна точка відкриває результат бою й показує, як змінився відсоток відмітки.
+Інсталятор уже є в Telegram-каналі SK1PN3S ModPack | WoT EU.
 
-**Порівняння мап**  
-Розділ «Мапи» показує, де на цій машині найкращі середні результати. Історію можна доповнити старими реплеями. Вони залишаються на твоєму ПК.
+**Чіткіша панель відмітки**  
+У бою та реплеях відсоток відмітки легше прочитати завдяки новому шрифту й напівпрозорому тлу. Рамка має згладжені краї, а написи залишаються чіткими й після збільшення панелі.
 
-**Чіткіший прогноз у бою**  
-Цифри стали більшими й контрастнішими. Картка за замовчуванням розташована правіше, щоб нагороди не закривали прогноз. Позиція, яку ти вибрав вручну, зберігається.
+**Статистика в неповних реплеях**  
+Якщо ти залишив бій завчасно, у реплеї все одно видно шкоду, допомогу та їхню суму. Якщо мод зберіг початковий відсоток відмітки, на панелі також буде прогноз. Риска означає, що початкових даних бракує.
 
-**Підсумок реплею**  
-Тепер видно шкоду, допомогу й загальну суму. Якщо лічильник у бою пропустив частину шкоди, картка показує різницю окремо. Вона вже врахована в підсумку.
+**Менше тексту в бою**  
+Утримуй Alt, щоб побачити імена союзників над танками. Після знищення твоєї машини подробиці влучань з’являються лише за наведенням на маркер. Решту часу вони не закривають сповіщення про допомогу.
 
-Підсумок доступний у реплеях із результатами бою. Округлені відсотки позначено як приблизні.
+**Мінімапа й екран завантаження**  
+Біля краю мінімапи назва танка переходить на інший бік значка. На екрані завантаження між статистикою XVM та значками престижу стало більше місця.
 
-Попередня версія для ручного встановлення. Налаштування стабільної версії зберігаються окремо.
+Для нових реплеїв початкові значення відмітки зберігаються на твоєму ПК. Прогноз може відрізнятися від підсумку бою.
 
----
+Тестова версія для ручного встановлення. Набір «Як у SK1PN3S» містить усі 58 пунктів. Ще 23 моди WG Mods тимчасово недоступні до підтвердження сумісності. Збірка пройшла автоматичні перевірки. У бою цю версію ще не тестували.
 
-## 🇨🇿 Co je nového v r18 Preview3
+## 🇨🇿 Co je nového · r18 Preview6
 
-**Historie vítězných znaků**  
-Na kartě znaků u vozidel V. a vyšší úrovně přibyla Historie. Graf zachycuje až 100 posledních bitev. Každý bod ukazuje výsledek bitvy a změnu procent.
+Instalátor najdeš v kanálu SK1PN3S ModPack | WoT EU na Telegramu.
 
-**Porovnání map**  
-V části Mapy je vidět, kde s daným vozidlem dosahuješ nejlepších průměrných výsledků. Historii lze doplnit staršími záznamy bitev. Soubory zůstávají na tvém počítači.
+**Přehlednější panel vítězných znaků**  
+Díky novému písmu a poloprůhlednému pozadí se čísla v bitvě i v záznamu lépe čtou. Panel má jemnější okraje a text zůstává ostrý i při zvětšení.
 
-**Čitelnější odhad v bitvě**  
-Číslice jsou větší a kontrastnější. Výchozí poloha karty je víc vpravo, takže ji nezakrývají oznámení o medailích. Ručně nastavená poloha zůstává zachována.
+**Statistiky v neúplných záznamech**  
+I když opustíš bitvu před koncem, v záznamu uvidíš poškození, asistenci a jejich součet. Pokud si mod na začátku bitvy uložil výchozí hodnotu, uvidíš i odhad. Když údaje chybí, místo procent se zobrazí pomlčka.
 
-**Souhrn na konci záznamu**  
-Karta zobrazuje poškození, asistenci a jejich součet. Pokud počítadlo v bitvě část poškození nezaznamenalo, rozdíl se zobrazí zvlášť. V součtu už je započítaný.
+**Méně textu v bitvě**  
+Podrž Alt, aby se nad spojeneckými vozidly zobrazila jména hráčů. Po zničení tvého vozidla se podrobnosti o zásahu zobrazí jen po najetí na značku. Jinak zůstane místo pro oznámení o asistenci.
 
-Souhrn je dostupný u záznamů s výsledky bitvy. Zaokrouhlená procenta jsou označena jako přibližná.
+**Minimapa a načítací obrazovka**  
+U okraje minimapy se název vozidla přesune na druhou stranu ikony. Na načítací obrazovce je teď více místa mezi statistikami XVM a ikonami prestiže.
 
-Testovací verze pro ruční instalaci. Nastavení stabilní verze se ukládá zvlášť.
+Výchozí hodnoty pro nové záznamy se ukládají do tvého počítače. Odhad se může lišit od výsledku bitvy.
 
----
+Testovací verze pro ruční instalaci. Sada SK1PN3S obsahuje všech 58 položek. Dalších 23 modů z WG Mods je dočasně nedostupných, dokud nebude potvrzena jejich kompatibilita. Verze prošla automatickými testy. V bitvě jsme ji zatím nevyzkoušeli.
 
-## 🇬🇧 What’s new in r18 Preview3
+## 🇬🇧 What’s new · r18 Preview6
 
-**Mark of Excellence history**  
-The marks panel now includes History for Tier V vehicles and above. The graph covers up to 100 recent battles. Each point shows the battle result and how your percentage changed.
+The installer is available in the SK1PN3S ModPack | WoT EU Telegram channel.
 
-**Map comparisons**  
-The Maps view shows where you get the best average results with each vehicle. You can fill gaps in your history with older replays. The files stay on your PC.
+**A clearer Marks of Excellence panel**  
+A new font and a translucent background make the numbers easier to read in battles and replays. The panel has smoother edges, and the text stays sharp when you enlarge it.
 
-**A clearer estimate in battle**  
-Larger digits and stronger contrast make the estimate easier to read. The panel now sits farther right by default, clear of medal alerts. Your custom position stays where you put it.
+**Stats in incomplete replays**  
+Even if you leave a battle early, you can still see your damage, assistance and combined total in the replay. If the mod saved your starting percentage, you’ll also see an estimate. A dash means the starting data is missing.
 
-**Replay summary**  
-The final panel shows damage, assistance and the combined total. If the in-battle counter missed any damage, the difference appears on a separate line and is already included in the total.
+**Less text in battle**  
+Hold Alt to see allied players’ names above their vehicles. After your vehicle is destroyed, hit details appear only when you hover over a marker, leaving room for assistance notifications.
 
-The summary is available for replays that contain battle results. Rounded percentages are marked as approximate.
+**Minimap and loading screen**  
+Near the edge of the minimap, vehicle names move to the other side of the icon. On the loading screen, there’s more space between XVM stats and Prestige badges.
 
-This preview is a manual install. Your stable version settings are stored separately.
+The mod stores starting values for new replays on your PC. The estimate can differ from the final battle result.
 
----
+This preview requires a manual installation. All 58 items in the SK1PN3S preset are available. The 23 optional add-ons from WG Mods are temporarily unavailable pending compatibility checks. This build passed automated checks. It hasn’t been tested in battle yet.
 
-SHA-256 `0a94ddd1b96594dd41116bb573775d773fd7f0ba3535b7cc9a83699bfe6afcd5`
+SHA-256 · `92676547c5440cc87d816edf32b558d369bf377f7366c5c985999eb62f3a9e5b`
