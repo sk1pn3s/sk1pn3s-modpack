@@ -1,67 +1,70 @@
-# 🐼 SK1PN3S ModPack · r18 Preview6 · WoT EU 2.4.2.2
+# 🐼 SK1PN3S ModPack r18 · WoT EU 2.4.2.2
 
-**[SK1PN3S ModPack](https://sk1pn3s.github.io/sk1pn3s-modpack/) · WoT EU 2.4.2.2 #1018 · Windows · XVM 14.0.0.0024**
+**[SK1PN3S ModPack r18 · WoT EU 2.4.2.2](https://sk1pn3s.github.io/sk1pn3s-modpack/)** · Windows · XVM 14.0.0.0024
 
-SK1PN3S-r18-Preview6.exe · 647.7 MiB · [GitHub Releases](https://github.com/sk1pn3s/sk1pn3s-modpack/releases)
+[SK1PN3S-r18.exe](https://sk1pn3s.github.io/sk1pn3s-modpack/) · 662.4 MiB
 
-## 🇺🇦 Що нового · r18 Preview6
+## 🇺🇦 Що нового в r18
 
-Інсталятор уже є в Telegram-каналі SK1PN3S ModPack | WoT EU.
+Відстежуй прогрес відмітки після кожного бою. У готовому наборі SK1PN3S — 58 пунктів, а для власної збірки знову доступні 23 додаткові моди.
 
-**Чіткіша панель відмітки**  
-У бою та реплеях відсоток відмітки легше прочитати завдяки новому шрифту й напівпрозорому тлу. Рамка має згладжені краї, а написи залишаються чіткими й після збільшення панелі.
+**Як змінилася відмітка за бій**  
+Вибери танк в ангарі й натисни «Історія» на панелі відміток. На графіку видно, на скільки зріс або знизився відсоток. Вибери бій, щоб побачити мапу, шкоду, допомогу та WN8.
 
-**Статистика в неповних реплеях**  
-Якщо ти залишив бій завчасно, у реплеї все одно видно шкоду, допомогу та їхню суму. Якщо мод зберіг початковий відсоток відмітки, на панелі також буде прогноз. Риска означає, що початкових даних бракує.
+Мапа та WN8 додаються автоматично, коли в локальній статистиці PMOD є точний збіг із випадковим боєм. Якщо даних бракує, побачиш прочерк. Старі бої можна додати з реплеїв через лаунчер.
 
-**Менше тексту в бою**  
-Утримуй Alt, щоб побачити імена союзників над танками. Після знищення твоєї машини подробиці влучань з’являються лише за наведенням на маркер. Решту часу вони не закривають сповіщення про допомогу.
+**Повернулися 23 додаткові моди**  
+На сторінках 14–16 знову можна вибрати менеджер реплеїв, HD Minimap, панель CHAMPi або MoE Calculator та інші моди. Для десяти з них лаунчер завантажує файли з WG Mods після підтвердження вибору.
 
-**Мінімапа й екран завантаження**  
-Біля краю мінімапи назва танка переходить на інший бік значка. На екрані завантаження між статистикою XVM та значками престижу стало більше місця.
+**П’ять нових опцій**  
+В ангарі можна переглянути середні показники танка й увімкнути нагадування про порожні слоти обладнання. Окремо налаштовуються масштаб інтерфейсу в режимі «Авто» та розмір кола зведення. Для стандартної графіки додано денне небо на Карелії, Малинівці й Прохорівці.
 
-Для нових реплеїв початкові значення відмітки зберігаються на твоєму ПК. Прогноз може відрізнятися від підсумку бою.
+**Чіткіші цифри в ангарі й у бою**  
+На світлому тлі краще видно пороги відміток у MoE Calculator. У бою панель SK1PN3S має напівпрозоре тло й згладжену рамку. На екрані завантаження збільшено відступ між статистикою XVM і значками престижу.
 
-Тестова версія для ручного встановлення. Набір «Як у SK1PN3S» містить усі 58 пунктів. Ще 23 моди WG Mods тимчасово недоступні до підтвердження сумісності. Збірка пройшла автоматичні перевірки. У бою цю версію ще не тестували.
+**Як оновитися**  
+Користуєшся Preview6? Закрий гру, завантаж r18 і встанови її вручну. У лаунчері можна ввімкнути автоматичне оновлення вибраних модів.
 
-## 🇨🇿 Co je nového · r18 Preview6
+## 🇨🇿 Co je nového v r18
 
-Instalátor najdeš v kanálu SK1PN3S ModPack | WoT EU na Telegramu.
+Sleduj po každé bitvě, jak se mění tvůj postup k dalšímu vítěznému znaku. Sestava SK1PN3S má 58 položek. Pro vlastní výběr je opět k dispozici 23 doplňkových modů.
 
-**Přehlednější panel vítězných znaků**  
-Díky novému písmu a poloprůhlednému pozadí se čísla v bitvě i v záznamu lépe čtou. Panel má jemnější okraje a text zůstává ostrý i při zvětšení.
+**Postup po jednotlivých bitvách**  
+V garáži vyber vozidlo a na panelu vítězných znaků zvol možnost „Historie“. Graf ukazuje, o kolik procentních bodů se tvůj výsledek změnil. Po výběru bitvy uvidíš mapu, způsobené poškození, asistenci a WN8.
 
-**Statistiky v neúplných záznamech**  
-I když opustíš bitvu před koncem, v záznamu uvidíš poškození, asistenci a jejich součet. Pokud si mod na začátku bitvy uložil výchozí hodnotu, uvidíš i odhad. Když údaje chybí, místo procent se zobrazí pomlčka.
+Mapa a WN8 se doplní automaticky, pokud se náhodnou bitvu podaří jednoznačně přiřadit k místním statistikám PMOD. Chybějící údaje označuje pomlčka. Starší bitvy lze importovat ze záznamů v instalačním programu.
 
-**Méně textu v bitvě**  
-Podrž Alt, aby se nad spojeneckými vozidly zobrazila jména hráčů. Po zničení tvého vozidla se podrobnosti o zásahu zobrazí jen po najetí na značku. Jinak zůstane místo pro oznámení o asistenci.
+**23 doplňkových modů je zpět**  
+Na stránkách 14–16 si opět můžeš vybrat správce záznamů bitev, HD Minimap, panel CHAMPi, MoE Calculator a další mody. U deseti z nich se po potvrzení výběru stáhnou soubory z WG Mods.
 
-**Minimapa a načítací obrazovka**  
-U okraje minimapy se název vozidla přesune na druhou stranu ikony. Na načítací obrazovce je teď více místa mezi statistikami XVM a ikonami prestiže.
+**Pět nových možností**  
+V garáži si můžeš zobrazit průměrné výsledky vozidla a zapnout upozornění na prázdné sloty pro vybavení. Zvlášť lze upravit měřítko rozhraní v automatickém režimu a velikost zaměřovacího kruhu. Se standardní grafikou si můžeš zapnout denní oblohu na mapách Karélie, Malinovka a Prochorovka.
 
-Výchozí hodnoty pro nové záznamy se ukládají do tvého počítače. Odhad se může lišit od výsledku bitvy.
+**Čitelnější údaje v garáži i v bitvě**  
+Prahové hodnoty v MoE Calculatoru jsou lépe vidět na světlém pozadí. Bitevní panel SK1PN3S má průsvitné pozadí a vyhlazené okraje. Na načítací obrazovce je více místa mezi statistikami XVM a ikonami prestiže.
 
-Testovací verze pro ruční instalaci. Sada SK1PN3S obsahuje všech 58 položek. Dalších 23 modů z WG Mods je dočasně nedostupných, dokud nebude potvrzena jejich kompatibilita. Verze prošla automatickými testy. V bitvě jsme ji zatím nevyzkoušeli.
+**Jak aktualizovat**  
+Používáš Preview6? Ukonči hru, stáhni si r18 a nainstaluj ji ručně. V instalačním programu můžeš zapnout automatické aktualizace vybraných modů.
 
-## 🇬🇧 What’s new · r18 Preview6
+## 🇬🇧 What’s new in r18
 
-The installer is available in the SK1PN3S ModPack | WoT EU Telegram channel.
+Track your Marks of Excellence after each battle. The SK1PN3S preset includes 58 items, and 23 optional mods are available again for custom setups.
 
-**A clearer Marks of Excellence panel**  
-A new font and a translucent background make the numbers easier to read in battles and replays. The panel has smoother edges, and the text stays sharp when you enlarge it.
+**See what each battle changed**  
+Select a tank in the Garage and open History on the Marks of Excellence panel. The graph shows how much your percentage rose or fell. Select a battle to see the map, damage, assistance and WN8.
 
-**Stats in incomplete replays**  
-Even if you leave a battle early, you can still see your damage, assistance and combined total in the replay. If the mod saved your starting percentage, you’ll also see an estimate. A dash means the starting data is missing.
+The map and WN8 are filled in automatically when a Random Battle has a unique match in your local PMOD stats. A dash means the data is missing. You can import older replays through the installer.
 
-**Less text in battle**  
-Hold Alt to see allied players’ names above their vehicles. After your vehicle is destroyed, hit details appear only when you hover over a marker, leaving room for assistance notifications.
+**23 optional mods are back**  
+Pages 14–16 once again offer Replays Manager, HD Minimap, the CHAMPi panel, MoE Calculator and more. Ten of these mods download files from WG Mods after you confirm your selection.
 
-**Minimap and loading screen**  
-Near the edge of the minimap, vehicle names move to the other side of the icon. On the loading screen, there’s more space between XVM stats and Prestige badges.
+**Five new options**  
+Check your tank’s average stats in the Garage and get a reminder when an equipment slot is empty. Adjust interface scaling in Auto mode and change the size of the aiming circle separately. With standard graphics, you can also turn on daytime skies on Karelia, Malinovka and Prokhorovka.
 
-The mod stores starting values for new replays on your PC. The estimate can differ from the final battle result.
+**Clearer numbers in the Garage and in battle**  
+MoE Calculator thresholds are easier to read against bright backgrounds. The SK1PN3S battle panel has a translucent background and smoother edges. On the loading screen, XVM stats and prestige icons are spaced farther apart.
 
-This preview requires a manual installation. All 58 items in the SK1PN3S preset are available. The 23 optional add-ons from WG Mods are temporarily unavailable pending compatibility checks. This build passed automated checks. It hasn’t been tested in battle yet.
+**How to update**  
+Using Preview6? Close the game, download r18 and install it manually. You can enable automatic updates for your selected mods in the installer.
 
-SHA-256 · `92676547c5440cc87d816edf32b558d369bf377f7366c5c985999eb62f3a9e5b`
+SHA-256 · `325a83a6fb4ab52b151227a0e7eb778f50303aff2e0d18fc1c635a65f7b60920`
